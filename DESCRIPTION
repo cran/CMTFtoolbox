@@ -1,8 +1,8 @@
 Package: CMTFtoolbox
 Title: Create (Advanced) Coupled Matrix and Tensor Factorization Models
-Version: 1.0.1
+Version: 1.1.1
 Authors@R: c(
-    person("Geert Roelof", "van der Ploeg", , "g.r.ploeg@uva.nl", role = c("aut", "cre"),
+    person("Geert Roelof", "van der Ploeg", , "roel@simula.no", role = c("aut", "cre"),
            comment = c(ORCID = "0009-0007-5204-3386")),
     person("Johan", "Westerhuis", , "j.a.westerhuis@uva.nl", role = "ctb",
            comment = c(ORCID = "0000-0002-6747-9779")),
@@ -18,7 +18,8 @@ RoxygenNote: 7.3.2
 Imports: clue, doParallel, dplyr, foreach, ggplot2, magrittr, methods,
         mize, multiway, parallel, pracma, rTensor, stats, tidyr
 Suggests: knitr, ggpubr, NPLStoolbox, plotrix, parafac4microbiome,
-        rmarkdown, testthat (>= 3.0.0), scales
+        rmarkdown, testthat (>= 3.0.0), scales, ggpattern, stringr,
+        readr
 Config/testthat/edition: 3
 VignetteBuilder: knitr
 Depends: R (>= 2.10)
@@ -27,7 +28,7 @@ URL: https://grvanderploeg.com/CMTFtoolbox/,
         https://github.com/GRvanderPloeg/CMTFtoolbox
 BugReports: https://github.com/GRvanderPloeg/CMTFtoolbox/issues
 NeedsCompilation: no
-Packaged: 2025-08-19 08:11:02 UTC; roelv
+Packaged: 2026-08-28 14:20:40 UTC; roelv
 Author: Geert Roelof van der Ploeg [aut, cre] (ORCID:
     <https://orcid.org/0009-0007-5204-3386>),
   Johan Westerhuis [ctb] (ORCID: <https://orcid.org/0000-0002-6747-9779>),
@@ -35,6 +36,6 @@ Author: Geert Roelof van der Ploeg [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-9780-1933>),
   Age Smilde [ctb] (ORCID: <https://orcid.org/0000-0002-3052-4644>),
   University of Amsterdam [cph, fnd]
-Maintainer: Geert Roelof van der Ploeg <g.r.ploeg@uva.nl>
+Maintainer: Geert Roelof van der Ploeg <roel@simula.no>
 Repository: CRAN
-Date/Publication: 2025-08-22 18:20:17 UTC
+Date/Publication: 2026-08-28 21:30:41 UTC
